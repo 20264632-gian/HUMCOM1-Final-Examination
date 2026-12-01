@@ -2,7 +2,7 @@
 
 Static storefront (HTML/CSS/vanilla JS). No build step, no backend. Open `index.html` in a browser or serve the folder with any static host.
 
-## File structure
+## 1 File structure
 
 ```
 index.html        Home: hero, shop, collections, about, contact
@@ -14,7 +14,7 @@ logo-street.png, hoodie.jpg, GraphicTee.png, cargopants.png, snapback.png   Imag
 
 Note: `style.css` must live at `css/style.css`, because both HTML files link to that path.
 
-## What changed in this revision
+## 2 What changed in this revision
 
 | # | Request | What was done |
 |---|---------|---------------|
@@ -32,7 +32,7 @@ Other changes made along the way:
 - New "Collections" section: tiles set the category filter and jump to the shop.
 - New "About" section with four short feature blocks.
 
-## How it works
+## 3 How it works
 
 - **Cart**: stored in `localStorage` under the key `ggCart` as `[{name, price, image, quantity}]`. Adding an existing item increases its quantity.
 - **Buy Now**: adds the item and goes to `cart.html`.
@@ -40,7 +40,7 @@ Other changes made along the way:
 - **Active nav**: `initNav()` in `script.js`. On `cart.html` no section link is highlighted, and the Cart button is marked active.
 - **Layout variables**: `--header-h` and `--footer-h` in `:root` control sticky/fixed bar heights, scroll offset and body padding. Change them there, not in several places.
 
-## Needs your attention
+## 4 Needs your attention
 
 1. **Placeholder contact details**: `hello@ggstreetwear.ph`, `+63 900 000 0000` and the hours are placeholders. Replace them in `index.html`.
 2. **Contact form does not send anything.** It validates and shows a confirmation only. Connect it to a service (for example Formspree, EmailJS or your own endpoint) in `initContact()`.
@@ -51,7 +51,7 @@ Other changes made along the way:
 7. **Interpretation of "slider"**: the original code had no carousel script, so the hero image panel was treated as the slider. If you meant something else, tell the next person which element.
 8. The original `script.js` was not provided, so a new one was written. If the old one had other features, they need to be merged.
 
-## Suggested next steps
+## 5 Suggested next steps
 
 - Add size/colour selection before add-to-cart.
 - Add a real checkout form (name, address, payment) and order confirmation.
