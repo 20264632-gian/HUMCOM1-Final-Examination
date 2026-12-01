@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | GG Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cart-page">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="GG Streetwear home">
+        <img src="logo-street.png" alt="GG Streetwear Logo" class="logo-img">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="index.html#shop" class="nav-link">Shop</a></li>
+          <li><a href="index.html#collections" class="nav-link">Collections</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="btn btn-small cart-link active" aria-current="page">
+        <span aria-hidden="true">🛒</span> Cart (<span id="cart-count">0</span>)
+      </a>
+    </div>
+  </header>
+
+  <main class="container cart-main">
+    <h1>YOUR SHOPPING CART</h1>
+
+    <div id="cart-items"></div>
+
+    <div id="cart-summary" class="cart-summary" hidden>
+      <div class="summary-row">
+        <span>Total Items</span>
+        <span id="total-items">0</span>
+      </div>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="subtotal">₱0.00</span>
+      </div>
+      <div class="summary-row summary-total">
+        <span>Total</span>
+        <span id="total-price">₱0.00</span>
+      </div>
+      <div class="cart-buttons">
+        <a href="index.html#shop" class="btn btn-outline">Continue Shopping</a>
+        <button class="btn" id="checkout-btn" type="button">Checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <a href="index.html#hero" class="footer-brand">GG <span>STREETWEAR</span></a>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html#shop">Shop</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/streetwear.official/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@streetwear.official" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/streetwear.official/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+
+      <p class="footer-copy">© 2026 GG STREETWEAR</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

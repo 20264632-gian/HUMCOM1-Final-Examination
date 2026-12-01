@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GG Streetwear | Urban Clothing Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="GG Streetwear home">
+        <img src="logo-street.png" alt="GG Streetwear Logo" class="logo-img">
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#shop" class="nav-link">Shop</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="btn btn-small cart-link" aria-label="View cart">
+        <span aria-hidden="true">🛒</span> Cart (<span id="cart-count">0</span>)
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <p class="tag">SEASON 01 / OUT NOW</p>
+        <h1>WEAR THE<br><span>STREET.</span></h1>
+        <p class="hero-text">
+          Oversized fits, bold graphics, limited drops.
+          Built for the next generation.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn">Shop Now</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section id="shop" class="section">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="tag">NEW COLLECTION</p>
+          <h2>Latest Gear</h2>
+          <p class="muted">Discover your next streetwear essential.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-group" id="gender-filter">
+            <button class="filter-btn active" data-gender="All">All</button>
+            <button class="filter-btn" data-gender="Men">Men</button>
+            <button class="filter-btn" data-gender="Women">Women</button>
+          </div>
+
+          <div class="filter-group" id="category-filter">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Tops">Tops</button>
+            <button class="filter-btn" data-category="Bottoms">Bottoms</button>
+            <button class="filter-btn" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+
+          <article class="card" data-gender="Men" data-category="Tops">
+            <div class="card-media">
+              <img class="card-img" src="hoodie.jpg" alt="Oversized Hoodie">
+            </div>
+            <div class="card-body">
+              <p class="product-category">Unisex / Tops</p>
+              <h3>Oversized Hoodie</h3>
+              <p class="price">₱499</p>
+              <div class="product-actions">
+                <button class="cart-btn" data-name="Oversized Hoodie" data-price="499" data-image="hoodie.jpg">Add to Cart</button>
+                <button class="buy-btn" data-name="Oversized Hoodie" data-price="499" data-image="hoodie.jpg">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-gender="Women" data-category="Tops">
+            <div class="card-media">
+              <span class="badge">SALE</span>
+              <img class="card-img" src="GraphicTee.png" alt="Graphic Tee">
+            </div>
+            <div class="card-body">
+              <p class="product-category">Unisex / Tops</p>
+              <h3>Graphic Tee</h3>
+              <p class="price">₱699</p>
+              <div class="product-actions">
+                <button class="cart-btn" data-name="Graphic Tee" data-price="699" data-image="GraphicTee.png">Add to Cart</button>
+                <button class="buy-btn" data-name="Graphic Tee" data-price="699" data-image="GraphicTee.png">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-gender="Men" data-category="Bottoms">
+            <div class="card-media">
+              <img class="card-img" src="cargopants.png" alt="Cargo Pants">
+            </div>
+            <div class="card-body">
+              <p class="product-category">Unisex / Bottoms</p>
+              <h3>Cargo Pants</h3>
+              <p class="price">₱599</p>
+              <div class="product-actions">
+                <button class="cart-btn" data-name="Cargo Pants" data-price="599" data-image="cargopants.png">Add to Cart</button>
+                <button class="buy-btn" data-name="Cargo Pants" data-price="599" data-image="cargopants.png">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-gender="Women" data-category="Accessories">
+            <div class="card-media">
+              <img class="card-img" src="snapback.png" alt="Snapback Cap">
+            </div>
+            <div class="card-body">
+              <p class="product-category">Head Style</p>
+              <h3>Snapback Cap</h3>
+              <p class="price">₱599</p>
+              <div class="product-actions">
+                <button class="cart-btn" data-name="Snapback Cap" data-price="599" data-image="snapback.png">Add to Cart</button>
+                <button class="buy-btn" data-name="Snapback Cap" data-price="599" data-image="snapback.png">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <article class="card" data-gender="Women" data-category="TOPS">
+            <div class="card-media">
+              <img class="card-img" src="tanktops.png" alt="Tank Top">
+            </div>
+            <div class="card-body">
+              <p class="product-category">Tops</p>
+              <h3>Tank Top</h3>
+              <p class="price">₱599</p>
+              <div class="product-actions">
+                <button class="cart-btn" data-name="Tank Top" data-price="599" data-image="tanktops.png">Add to Cart</button>
+                <button class="buy-btn" data-name="Tank Top" data-price="599" data-image="tanktops.png">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="no-products" class="no-products" hidden>No products found.</p>
+
+      </div>
+    </section>
+
+    
+    <section id="collections" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">BROWSE BY</p>
+          <h2>Collections</h2>
+        </div>
+        <div class="collection-grid">
+          <a href="#shop" class="collection-tile" data-category="Tops">
+            <span class="collection-name">Tops</span>
+            <span class="collection-link">Shop tops →</span>
+          </a>
+          <a href="#shop" class="collection-tile" data-category="Bottoms">
+            <span class="collection-name">Bottoms</span>
+            <span class="collection-link">Shop bottoms →</span>
+          </a>
+          <a href="#shop" class="collection-tile" data-category="Accessories">
+            <span class="collection-name">Accessories</span>
+            <span class="collection-link">Shop accessories →</span>
+          </a>
+          <a href="#shop" class="collection-tile" data-category="All">
+            <span class="collection-name">Everything</span>
+            <span class="collection-link">Shop all →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">WHO WE ARE</p>
+          <h2>About GG</h2>
+          <p class="muted about-text">GG Streetwear is urban clothing for the next generation: oversized fits, bold graphics and limited drops.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature"><h3>Oversized Fits</h3><p class="muted">Relaxed cuts made to be worn your way.</p></div>
+          <div class="feature"><h3>Limited Drops</h3><p class="muted">Small runs, so you stand out.</p></div>
+          <div class="feature"><h3>Bold Graphics</h3><p class="muted">Designs inspired by the street.</p></div>
+          <div class="feature"><h3>Built for Daily Wear</h3><p class="muted">Pieces that hold up from day to night.</p></div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">GET IN TOUCH</p>
+          <h2>Contact Us</h2>
+          <p class="muted">Questions about an order or a drop? Send us a message.</p>
+        </div>
+
+        <div class="contact-layout">
+          <ul class="contact-info">
+            <li><strong>Email</strong><a href="mailto:hello@ggstreetwear.ph">hello@ggstreetwear.ph</a></li>
+            <li><strong>Phone</strong><a href="tel:+639000000000">+63 0912 345 6789</a></li>
+            <li><strong>Location</strong><span>Baguio City, Philippines</span></li>
+            <li><strong>Hours</strong><span>Mon – Sat, 10:00 AM – 7:00 PM</span></li>
+          </ul>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" name="name" autocomplete="name" required>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" name="email" autocomplete="email" required>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" rows="4" required></textarea>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-brand">GG <span>STREETWEAR</span></a>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/streetwear.official/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@streetwear.official" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/streetwear.official/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+
+      <p class="footer-copy">© 2026 GG STREETWEAR</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
